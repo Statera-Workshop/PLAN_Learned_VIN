@@ -1,0 +1,17 @@
+{
+ "name": "plan_vin",
+ "group": "PLAN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above chance",
+ "metric": "action accuracy",
+ "value": 0.7013,
+ "chance": 0.125,
+ "first10_loss": 1.94603,
+ "last10_loss": 0.57598,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 15:14",
+ "notes": "15000 train / 3000 test states; steps 6000"
+}
